@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Night Just for You</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <section id="terminal-screen">
+    <div class="terminal-window">
+      <div class="terminal-top">
+        <span></span><span></span><span></span>
+        <p>happybirthday.mylove</p>
+      </div>
+      <div id="terminal-text"></div>
+      <button id="enter-button" class="hidden">ENTER ↗</button>
+    </div>
+  </section>
+
+  <main id="birthday-scene" class="hidden">
+    <div class="city-background"></div>
+    <div class="city-shade"></div>
+    <div class="distant-glow"></div>
+
+    <header class="scene-heading">
+      <p class="eyebrow">Xronia Polla Agapi mou</p>
+      <h1>la multi ani ,te iubesc mult iubi</h1>
+      <p class="subheading">Here is a suprise for you from your future wife</p>
+    </header>
+
+    <div class="moon-glow"></div>
+
+    <div class="water">
+      <div class="water-reflection"></div>
+      <div class="water-ripples"></div>
+    </div>
+
+    <section class="terrace">
+      <div class="table-shadow"></div>
+
+      <div class="table">
+        <div class="table-top">
+          <div class="table-grain"></div>
+
+          <div class="cake-area">
+            <div class="cake-plate"></div>
+            <div class="cake">
+              <div class="cake-top"></div>
+              <div class="cake-body"></div>
+              <div class="chocolate-drip drip-one"></div>
+              <div class="chocolate-drip drip-two"></div>
+              <div class="chocolate-drip drip-three"></div>
+              <div class="gold-decor"></div>
+
+              <div class="candles">
+                <div class="candle"><i class="flame"></i></div>
+                <div class="candle"><i class="flame"></i></div>
+                <div class="candle"><i class="flame"></i></div>
+              </div>
+            </div>
+            <p class="cake-caption">Make a wish baby!</p>
+          </div>
+
+          <div class="teddy" aria-label="Small teddy bear">
+            <div class="teddy-ear left"></div>
+            <div class="teddy-ear right"></div>
+            <div class="teddy-head">
+              <div class="teddy-eye eye-left"></div>
+              <div class="teddy-eye eye-right"></div>
+              <div class="teddy-muzzle"></div>
+            </div>
+            <div class="teddy-body"></div>
+            <div class="teddy-arm arm-left"></div>
+            <div class="teddy-arm arm-right"></div>
+            <div class="teddy-foot foot-left"></div>
+            <div class="teddy-foot foot-right"></div>
+          </div>
+
+          <button id="open-card" class="note-card">
+            <span class="note-small">A little note</span>
+            <span class="note-title">For you</span>
+            <span class="note-heart">♡</span>
+            <span class="note-hint">Open me</span>
+          </button>
+
+          <div class="photo-frame frame-one">
+            <label for="photo-one">＋</label>
+            <input id="photo-one" type="file" accept="image/*">
+          </div>
+
+          <div class="photo-frame frame-two">
+            <label for="photo-two">＋</label>
+            <input id="photo-two" type="file" accept="image/*">
+          </div>
+
+          <div class="photo-frame frame-three">
+            <label for="photo-three">＋</label>
+            <input id="photo-three" type="file" accept="image/*">
+          </div>
+
+          <div class="photo-frame frame-four">
+            <label for="photo-four">＋</label>
+            <input id="photo-four" type="file" accept="image/*">
+          </div>
+        </div>
+
+        <div class="table-front"></div>
+        <div class="table-leg leg-left"></div>
+        <div class="table-leg leg-right"></div>
+      </div>
+
+      <div class="scene-actions">
+        <button id="blow-button">✦ Blow out the candles</button>
+        <p id="wish-message">Make a wish before you blow them out hehe</p>
+      </div>
+    </section>
+
+    <footer class="scene-footer">
+      <span> “So encourage each other and build each other up, just as you are already doing.”</span>
+      <span> 1 Thessalonians 5:11</span>
+      <span>♡</span>
+    </footer>
+  </main>
+
+  <div id="letter-modal" class="modal hidden">
+    <div class="letter-paper">
+      <button id="close-card" class="close-card">×</button>
+      <p class="letter-eyebrow">A NOTE FROM ME TO YOU</p>
+      <h2>Happy Birthday my baby</h2>
+      <textarea id="birthday-message"
+        placeholder="Write your own birthday message here..."></textarea>
+      <p class="letter-footer">With love, Dimitra ♡</p>
+      <button id="save-message">Save my message</button>
+      <p id="save-status"></p>
+    </div>
+  </div>
+</body>
+</html>
